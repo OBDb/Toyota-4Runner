@@ -20,20 +20,19 @@ test_cases:
     7582A10076116000045
     7582A21000000000000
 - expected_values:
+    4RUNNER_TT_FR: 21
+    4RUNNER_TT_RL: 23
+    4RUNNER_TT_RR: 23
+  response: |-
+    7582A10076116003D3F
+    7582A213F0000000000
+- expected_values:
     4RUNNER_TT_FR: 39
     4RUNNER_TT_RL: 36
     4RUNNER_TT_RR: 44
   response: |-
     7582A10076116004F4C
     7582A21540000000000
-- expected_values:
-    4RUNNER_TT_FL: 5
-    4RUNNER_TT_FR: 7
-    4RUNNER_TT_RL: 6
-    4RUNNER_TT_RR: 7
-  response: |-
-    7582A100761162D2F2E
-    7582A212F0000000000
 - expected_values:
     4RUNNER_TT_FL: 39
     4RUNNER_TT_FR: 38
