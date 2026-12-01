@@ -27,13 +27,6 @@ test_cases:
     4RUNNER_ZP_YAW: 0
   response: |-
     7B8100961460000807F
-    7B821D0FF0100000000
-- expected_values:
-    4RUNNER_ZP_DEC: 0
-    4RUNNER_ZP_DEC2: 0
-    4RUNNER_ZP_YAW: 0
-  response: |-
-    7B8100961460000807F
     7B821F0FF0200000000
 - expected_values:
     4RUNNER_ZP_DEC: 0
@@ -49,3 +42,10 @@ test_cases:
   response: |-
     7B81009614600008080
     7B821064F1F00000000
+- expected_values:
+    4RUNNER_ZP_DEC: 0
+    4RUNNER_ZP_DEC2: 0
+    4RUNNER_ZP_YAW: 0
+  response: |-
+    7B81009614600008080
+    7B821104F1F00000000
