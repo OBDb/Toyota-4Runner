@@ -12,3 +12,9 @@ test_cases:
   response: |-
     7B81009610580800307
     7B8210002E000000000
+- expected_values:
+    4RUNNER_DECEL: 0.35647
+    4RUNNER_DECEL_2: -0.07129
+  response: |-
+    7B810096105827F02F2
+    7B82100009B00000000
