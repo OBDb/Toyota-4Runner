@@ -7,6 +7,9 @@ test_cases:
     4RUNNER_SPD_NT: 700
   response: 7E80461810E00
 - expected_values:
+    4RUNNER_SPD_NT: 750
+  response: 7E80461810F00
+- expected_values:
     4RUNNER_SPD_NT: 850
   response: '7E80461811100'
 - expected_values:
