@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     4RUNNER_OIL_CHANGE_ODO: 3862.4256
   response: 7C803614118
+- expected_values:
+    4RUNNER_OIL_CHANGE_ODO: 8207.6544
+  response: 7C803614133
