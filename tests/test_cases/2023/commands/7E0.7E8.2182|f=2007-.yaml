@@ -1,6 +1,10 @@
 command_id: 7E0.7E8.2182|f=2007-
 test_cases:
 - expected_values:
+    4RUNNER_ATF_PAN_T: 11.875
+    4RUNNER_ATF_TQC_T: 11.875
+  response: 7E806618233E033E0
+- expected_values:
     4RUNNER_ATF_PAN_T: 13.75
     4RUNNER_ATF_TQC_T: 15
   response: 7E806618235C03700
@@ -8,14 +12,6 @@ test_cases:
     4RUNNER_ATF_PAN_T: 15
     4RUNNER_ATF_TQC_T: 15
   response: '7E806618237003700'
-- expected_values:
-    4RUNNER_ATF_PAN_T: 16.875
-    4RUNNER_ATF_TQC_T: 16.25
-  response: 7E806618238E03840
-- expected_values:
-    4RUNNER_ATF_PAN_T: 16.875
-    4RUNNER_ATF_TQC_T: 16.875
-  response: 7E806618238E038E0
 - expected_values:
     4RUNNER_ATF_PAN_T: 102.5
     4RUNNER_ATF_TQC_T: 110
