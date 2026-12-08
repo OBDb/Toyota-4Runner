@@ -953,6 +953,10 @@
     {"id": "4RUNNER_DESTINATION",     "path": "Engine", "fmt": {"bix": 120, "len": 8, "max": 255,                            "unit": "scalar" }, "name": "Destination"},
     {"id": "4RUNNER_MODEL_YEAR",      "path": "Engine", "fmt": {"bix": 128, "len": 8, "max": 2155, "min": 1900, "add": 1900, "unit": "scalar" }, "name": "Model year"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "CD"}, "freq": 0.25,
+  "signals": [
+    {"id": "4RUNNER_ICE_ACT_TQ", "path": "Engine", "fmt": { "len": 8, "max": 127, "min": -128, "mul": 1.000051319, "add": -128.006569, "unit": "newtonMeters" }, "name": "ICE, actual torque"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"21": "D3"}, "freq": 0.25, "dbgfilter": { "to": 2006, "from": 2008 },
   "signals": [
     {"id": "4RUNNER_CRUISE_CTRL_SPD", "path": "Movement", "fmt": {"bix": 8,  "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Cruise control speed", "suggestedMetric": "cruiseSetSpeed"},
