@@ -4,5 +4,5 @@ test_cases:
     4RUNNER_FLI: 8.62745
   response: 70804621F2F16
 - expected_values:
-    4RUNNER_FLI: 31.37255
-  response: 70804621F2F50
+    4RUNNER_FLI: 92.54902
+  response: 70804621F2FEC
