@@ -1,0 +1,5 @@
+command_id: 700.708.221F2F|f=2025-
+test_cases:
+- expected_values:
+    4RUNNER_FLI: 27.84314
+  response: 70804621F2F47
