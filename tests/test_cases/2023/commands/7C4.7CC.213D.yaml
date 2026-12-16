@@ -4,6 +4,12 @@ test_cases:
     4RUNNER_ADJUSTED_AMBIENT_T: 16.56
   response: 7CC03613D94
 - expected_values:
+    4RUNNER_ADJUSTED_AMBIENT_T: 16.88
+  response: 7CC03613D95
+- expected_values:
+    4RUNNER_ADJUSTED_AMBIENT_T: 17.2
+  response: 7CC03613D96
+- expected_values:
     4RUNNER_ADJUSTED_AMBIENT_T: 18.48
   response: 7CC03613D9A
 - expected_values:
