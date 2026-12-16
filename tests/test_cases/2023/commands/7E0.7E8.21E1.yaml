@@ -10,3 +10,8 @@ test_cases:
   response: |-
     7E8100A61E1000020B8
     7E82100002673000000
+- expected_values:
+    4RUNNER_CODES_INCLUDE: 0
+  response: |-
+    7E8100A61E100002AEF
+    7E821000017DC000000

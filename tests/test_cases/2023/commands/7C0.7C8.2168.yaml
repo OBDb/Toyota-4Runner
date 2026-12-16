@@ -1,6 +1,9 @@
 command_id: 7C0.7C8.2168
 test_cases:
 - expected_values:
+    4RUNNER_RHEOSTAT: 243
+  response: 7C8036168F3
+- expected_values:
     4RUNNER_RHEOSTAT: 249
   response: 7C8036168F9
 - expected_values:
