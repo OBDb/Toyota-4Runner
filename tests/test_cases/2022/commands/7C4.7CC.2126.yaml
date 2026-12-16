@@ -4,5 +4,23 @@ test_cases:
     4RUNNER_ECT: 71.3
   response: 7CC036126C8
 - expected_values:
+    4RUNNER_ECT: 83.9
+  response: 7CC036126EC
+- expected_values:
+    4RUNNER_ECT: 84.25
+  response: 7CC036126ED
+- expected_values:
+    4RUNNER_ECT: 86.35
+  response: 7CC036126F3
+- expected_values:
+    4RUNNER_ECT: 87.05
+  response: 7CC036126F5
+- expected_values:
+    4RUNNER_ECT: 87.4
+  response: 7CC036126F6
+- expected_values:
+    4RUNNER_ECT: 87.75
+  response: 7CC036126F7
+- expected_values:
     4RUNNER_ECT: 88.45
   response: 7CC036126F9
