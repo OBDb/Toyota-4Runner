@@ -1,6 +1,12 @@
 command_id: 7B0.7B8.2105
 test_cases:
 - expected_values:
+    4RUNNER_DECEL: -1.212
+    4RUNNER_DECEL_2: -0.21388
+  response: |-
+    7B810096105777E02D7
+    7B82100023100000000
+- expected_values:
     4RUNNER_DECEL: 0.07129
     4RUNNER_DECEL_2: 0.07129
   response: |-
@@ -24,3 +30,15 @@ test_cases:
   response: |-
     7B810096105827F02F2
     7B82100009B00000000
+- expected_values:
+    4RUNNER_DECEL: 0.64165
+    4RUNNER_DECEL_2: -0.78424
+  response: |-
+    7B810096105847A04A2
+    7B821130F7E00000000
+- expected_values:
+    4RUNNER_DECEL: 0.64165
+    4RUNNER_DECEL_2: 0.07129
+  response: |-
+    7B810096105848002A4
+    7B82100033700000000
