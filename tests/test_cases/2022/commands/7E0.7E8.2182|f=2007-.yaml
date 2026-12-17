@@ -1,25 +1,21 @@
 command_id: 7E0.7E8.2182|f=2007-
 test_cases:
 - expected_values:
-    4RUNNER_ATF_PAN_T: 28.125
-    4RUNNER_ATF_TQC_T: 32.5
-  response: '7E806618244204880'
+    4RUNNER_ATF_PAN_T: 3.125
+    4RUNNER_ATF_TQC_T: 4.375
+  response: 7E80661822B202C60
 - expected_values:
-    4RUNNER_ATF_PAN_T: 30
-    4RUNNER_ATF_TQC_T: 33.125
-  response: '7E806618246004920'
+    4RUNNER_ATF_PAN_T: 5
+    4RUNNER_ATF_TQC_T: 5
+  response: 7E80661822D002D00
 - expected_values:
-    4RUNNER_ATF_PAN_T: 50.625
-    4RUNNER_ATF_TQC_T: 60
-  response: 7E80661825AA06400
+    4RUNNER_ATF_PAN_T: 7.5
+    4RUNNER_ATF_TQC_T: 6.875
+  response: 7E80661822F802EE0
 - expected_values:
-    4RUNNER_ATF_PAN_T: 55.625
-    4RUNNER_ATF_TQC_T: 61.875
-  response: 7E80661825FA065E0
-- expected_values:
-    4RUNNER_ATF_PAN_T: 63.75
-    4RUNNER_ATF_TQC_T: 66.875
-  response: 7E806618267C06AE0
+    4RUNNER_ATF_PAN_T: 11.875
+    4RUNNER_ATF_TQC_T: 10
+  response: 7E806618233E03200
 - expected_values:
     4RUNNER_ATF_PAN_T: 63.75
     4RUNNER_ATF_TQC_T: 68.125
