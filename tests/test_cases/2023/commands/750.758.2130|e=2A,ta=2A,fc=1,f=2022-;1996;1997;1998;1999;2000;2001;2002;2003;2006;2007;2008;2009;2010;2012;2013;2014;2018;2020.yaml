@@ -15,6 +15,11 @@ test_cases:
     7582A10076130000000
     7582A21910000000000
 - expected_values:
+    4RUNNER_TP_RR: 2.25862
+  response: |-
+    7582A10076130000000
+    7582A21A00000000000
+- expected_values:
     4RUNNER_TP_RL: 1.62069
   response: |-
     7582A1007613000007B
