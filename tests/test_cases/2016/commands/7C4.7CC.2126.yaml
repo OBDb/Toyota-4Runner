@@ -1,8 +1,8 @@
 command_id: 7C4.7CC.2126
 test_cases:
 - expected_values:
-    4RUNNER_ECT: 16
-  response: 7CC0361262A
+    4RUNNER_ECT: 1.3
+  response: 7CC03612600
 - expected_values:
     4RUNNER_ECT: 90.55
   response: 7CC036126FF
