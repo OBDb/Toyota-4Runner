@@ -31,6 +31,12 @@ test_cases:
     4RUNNER_YAW_RATE: 0
   response: 7B807614700FF807FC6
 - expected_values:
+    4RUNNER_LAT_G: 0.04
+    4RUNNER_LNG_G: 0.02
+    4RUNNER_STEER_ANGLE: -490.2
+    4RUNNER_YAW_RATE: -10
+  response: 7B80761470201766CDA
+- expected_values:
     4RUNNER_LAT_G: 0.08
     4RUNNER_LNG_G: 0.02
     4RUNNER_STEER_ANGLE: 411.2
@@ -42,12 +48,6 @@ test_cases:
     4RUNNER_STEER_ANGLE: -201
     4RUNNER_YAW_RATE: -18
   response: 7B8076147F8FE6E7826
-- expected_values:
-    4RUNNER_LAT_G: -0.06
-    4RUNNER_LNG_G: 0.06
-    4RUNNER_STEER_ANGLE: -283.4
-    4RUNNER_YAW_RATE: -9
-  response: 7B8076147FD037774EE
 - expected_values:
     4RUNNER_LAT_G: -0.02
     4RUNNER_LNG_G: 0
