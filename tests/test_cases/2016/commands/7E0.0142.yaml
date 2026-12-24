@@ -1,8 +1,8 @@
 command_id: 7E0.0142
 test_cases:
 - expected_values:
-    VPWR: 12.148
-  response: 7E80441422F74
+    VPWR: 10.917
+  response: 7E80441422AA5
 - expected_values:
     VPWR: 14.082
   response: '7E80441423702'
