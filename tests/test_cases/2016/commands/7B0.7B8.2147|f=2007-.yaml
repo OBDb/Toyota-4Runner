@@ -45,6 +45,6 @@ test_cases:
 - expected_values:
     4RUNNER_LAT_G: -0.02
     4RUNNER_LNG_G: 0
-    4RUNNER_STEER_ANGLE: 373.5
+    4RUNNER_STEER_ANGLE: -20.6
     4RUNNER_YAW_RATE: -3
-  response: 7B8076147FF007D8E97
+  response: 7B8076147FF007D7F32
