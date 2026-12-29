@@ -17,9 +17,9 @@ test_cases:
     4RUNNER_ATF_TQC_T: 17.5
   response: 7E806618238E03980
 - expected_values:
-    4RUNNER_ATF_PAN_T: 21.875
+    4RUNNER_ATF_PAN_T: 16.875
     4RUNNER_ATF_TQC_T: 25
-  response: 7E80661823DE04100
+  response: 7E806618238E04100
 - expected_values:
     4RUNNER_ATF_PAN_T: 92.5
     4RUNNER_ATF_TQC_T: 102.5
